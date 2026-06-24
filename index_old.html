@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Komfy | Everyday. Effortless. Komfy.</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f7f2ea;
+color:#222;
+}
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 10%;
+background:#f7f2ea;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.brand{
+font-size:22px;
+font-weight:bold;
+letter-spacing:2px;
+}
+
+.menu a{
+text-decoration:none;
+color:#222;
+margin-left:25px;
+font-weight:500;
+}
+.hero{
+height:90vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+}
+.logo{
+width:220px;
+max-width:70%;
+margin-bottom:25px;
+border-radius:50%;
+}
+.hero h1{
+font-size:4rem;
+letter-spacing:3px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:1.2rem;
+margin-bottom:25px;
+}
+
+.btn{
+display:inline-block;
+background:#222;
+color:white;
+padding:14px 30px;
+text-decoration:none;
+border-radius:40px;
+transition:.3s;
+}
+
+.btn:hover{
+opacity:.85;
+}
+
+.section{
+padding:80px 10%;
+}
+
+.section h2{
+text-align:center;
+margin-bottom:40px;
+font-size:2rem;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+padding:30px;
+border-radius:15px;
+text-align:center;
+box-shadow:0 5px 20px rgba(0,0,0,.08);
+}
+
+.placeholder{
+height:180px;
+background:#ece7de;
+border-radius:12px;
+margin-bottom:15px;
+display:flex;
+align-items:center;
+justify-content:center;
+font-weight:bold;
+color:#777;
+}
+
+.about{
+text-align:center;
+max-width:700px;
+margin:auto;
+font-size:1.1rem;
+line-height:1.8;
+}
+
+.cta{
+background:#222;
+color:white;
+text-align:center;
+padding:80px 20px;
+}
+
+.cta h2{
+margin-bottom:20px;
+}
+
+.footer{
+text-align:center;
+padding:30px;
+font-size:14px;
+}
+@media (max-width: 768px) {
+
+    .navbar{
+        flex-direction:column;
+        gap:15px;
+    }
+
+    .menu{
+        display:flex;
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:15px;
+    }
+
+    .logo{
+        width:220px;
+    }
+
+    .hero{
+        height:auto;
+        padding-top:40px;
+        padding-bottom:40px;
+    }
+
+    .cards{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .card{
+        width:90%;
+        max-width:320px;
+    }
+}
+</style>
+</head>
+<body>
+<nav class="navbar">
+  <div class="brand">KOMFY</div>
+
+  <div class="menu">
+    <a href="#collections">Collections</a>
+    <a href="#new">New Arrivals</a>
+    <a href="#about">About</a>
+  </div>
+</nav>
+<section class="hero">
+
+<img src="images/logo.png" alt="Komfy Logo" class="logo">
+
+<a class="btn"
+href="https://wa.me/923095835582"
+target="_blank">
+Shop on WhatsApp
+</a>
+
+</section>
+
+<section class="section" id="collections">
+
+<h2>Collections</h2>
+
+<div class="cards">
+
+<div class="card">
+<div class="placeholder">Men's Collection</div>
+<h3>Men's Casual Wear</h3>
+<p>Comfortable footwear for everyday use.</p>
+</div>
+
+<div class="card">
+<div class="placeholder">Ladies Collection</div>
+<h3>Ladies Casual Wear</h3>
+<p>Stylish comfort for daily life.</p>
+</div>
+
+<div class="card">
+<div class="placeholder">EVA Sliders</div>
+<h3>EVA Sliders</h3>
+<p>Lightweight & ultra comfortable.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="new">
+
+<h2>New Arrivals</h2>
+
+<div class="cards">
+
+<div class="card">
+<div class="placeholder">Coming Soon</div>
+<h3>New Arrival</h3>
+<p>Product details will appear here.</p>
+</div>
+
+<div class="card">
+<div class="placeholder">Coming Soon</div>
+<h3>New Arrival</h3>
+<p>Product details will appear here.</p>
+</div>
+
+<div class="card">
+<div class="placeholder">Coming Soon</div>
+<h3>New Arrival</h3>
+<p>Product details will appear here.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="about">
+
+<h2>About Komfy</h2>
+
+<div class="about">
+
+<p>
+Komfy brings premium casual footwear designed for everyday comfort.
+From stylish men's shoes and ladies footwear to ultra-light EVR sliders,
+every pair is selected to make your daily routine more comfortable.
+</p>
+
+</div>
+
+</section>
+
+<section class="cta">
+
+<h2>Need the Latest Arrivals?</h2>
+
+<p style="margin-bottom:25px;">
+Message us directly on WhatsApp.
+</p>
+
+<a class="btn"
+href="https://wa.me/923095835582"
+target="_blank">
+Chat on WhatsApp
+</a>
+
+</section>
+
+<div class="footer">
+© 2026 KOMFY. All Rights Reserved.
+</div>
+
+</body>
+</html>

@@ -12,69 +12,95 @@
 margin:0;
 padding:0;
 box-sizing:border-box;
-font-family:Arial, sans-serif;
+font-family:Arial,sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
 }
 
 body{
 background:#f7f2ea;
 color:#222;
 }
+
+/* NAVBAR */
+
 .navbar{
 display:flex;
 justify-content:space-between;
 align-items:center;
-padding:20px 10%;
+padding:20px 8%;
 background:#f7f2ea;
 position:sticky;
 top:0;
 z-index:1000;
+box-shadow:0 2px 10px rgba(0,0,0,.05);
 }
 
 .brand{
-font-size:22px;
+font-size:28px;
 font-weight:bold;
-letter-spacing:2px;
+letter-spacing:3px;
+}
+
+.menu{
+display:flex;
+gap:25px;
 }
 
 .menu a{
 text-decoration:none;
 color:#222;
-margin-left:25px;
-font-weight:500;
+font-weight:600;
 }
+
+/* HERO */
+
 .hero{
-height:90vh;
+min-height:90vh;
 display:flex;
-flex-direction:column;
-justify-content:center;
 align-items:center;
-text-align:center;
-padding:20px;
+justify-content:space-between;
+padding:60px 8%;
+gap:50px;
 }
-.logo{
-width:220px;
-max-width:70%;
-margin-bottom:25px;
-border-radius:50%;
+
+.hero-content{
+flex:1;
 }
-.hero h1{
+
+.hero-content h1{
 font-size:4rem;
-letter-spacing:3px;
 margin-bottom:15px;
 }
 
-.hero p{
+.hero-content p{
 font-size:1.2rem;
-margin-bottom:25px;
+line-height:1.7;
+margin-bottom:30px;
+}
+
+.hero-image{
+flex:1;
+text-align:center;
+}
+
+.hero-image img{
+width:100%;
+max-width:500px;
+border-radius:25px;
+box-shadow:0 15px 40px rgba(0,0,0,.15);
 }
 
 .btn{
 display:inline-block;
+padding:15px 35px;
 background:#222;
 color:white;
-padding:14px 30px;
 text-decoration:none;
-border-radius:40px;
+border-radius:50px;
+font-weight:bold;
 transition:.3s;
 }
 
@@ -82,49 +108,101 @@ transition:.3s;
 opacity:.85;
 }
 
+/* SECTIONS */
+
 .section{
-padding:80px 10%;
+padding:90px 8%;
 }
 
 .section h2{
 text-align:center;
-margin-bottom:40px;
-font-size:2rem;
+font-size:2.3rem;
+margin-bottom:50px;
 }
 
-.cards{
+.products-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.product-card{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 8px 25px rgba(0,0,0,.08);
+}
+
+.product-card img{
+width:100%;
+height:260px;
+object-fit:cover;
+}
+
+.product-card h3{
+padding:15px;
+text-align:center;
+}
+
+.product-card p{
+padding:0 15px 20px;
+text-align:center;
+color:#555;
+}
+
+/* SIZE GUIDE */
+
+.size-guide{
+max-width:800px;
+margin:auto;
+overflow-x:auto;
+}
+
+table{
+width:100%;
+border-collapse:collapse;
+background:white;
+box-shadow:0 8px 25px rgba(0,0,0,.08);
+}
+
+th,td{
+padding:15px;
+text-align:center;
+border:1px solid #ddd;
+}
+
+th{
+background:#222;
+color:white;
+}
+
+/* WHY KOMFY */
+
+.features{
 display:grid;
 grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
-gap:20px;
+gap:25px;
 }
 
-.card{
+.feature{
 background:white;
 padding:30px;
-border-radius:15px;
+border-radius:20px;
 text-align:center;
-box-shadow:0 5px 20px rgba(0,0,0,.08);
+box-shadow:0 8px 25px rgba(0,0,0,.08);
 }
 
-.placeholder{
-height:180px;
-background:#ece7de;
-border-radius:12px;
-margin-bottom:15px;
-display:flex;
-align-items:center;
-justify-content:center;
-font-weight:bold;
-color:#777;
-}
+/* ABOUT */
 
 .about{
-text-align:center;
-max-width:700px;
+max-width:900px;
 margin:auto;
+text-align:center;
+line-height:1.9;
 font-size:1.1rem;
-line-height:1.8;
 }
+
+/* CTA */
 
 .cta{
 background:#222;
@@ -134,122 +212,206 @@ padding:80px 20px;
 }
 
 .cta h2{
+font-size:2.2rem;
 margin-bottom:20px;
 }
 
+.cta p{
+margin-bottom:30px;
+}
+
+/* FOOTER */
+
 .footer{
 text-align:center;
-padding:30px;
+padding:25px;
 font-size:14px;
 }
-@media (max-width: 768px) {
 
-    .navbar{
-        flex-direction:column;
-        gap:15px;
-    }
+/* MOBILE */
 
-    .menu{
-        display:flex;
-        flex-wrap:wrap;
-        justify-content:center;
-        gap:15px;
-    }
+@media(max-width:768px){
 
-    .logo{
-        width:220px;
-    }
-
-    .hero{
-        height:auto;
-        padding-top:40px;
-        padding-bottom:40px;
-    }
-
-    .cards{
-        flex-direction:column;
-        align-items:center;
-    }
-
-    .card{
-        width:90%;
-        max-width:320px;
-    }
+.hero{
+flex-direction:column-reverse;
+text-align:center;
 }
+
+.hero-content h1{
+font-size:2.8rem;
+}
+
+.navbar{
+flex-direction:column;
+gap:15px;
+}
+
+.menu{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+}
+
 </style>
 </head>
-<body>
-<nav class="navbar">
-  <div class="brand">KOMFY</div>
 
-  <div class="menu">
-    <a href="#collections">Collections</a>
-    <a href="#new">New Arrivals</a>
-    <a href="#about">About</a>
-  </div>
+<body>
+
+<nav class="navbar">
+<div class="brand">KOMFY</div>
+
+<div class="menu">
+<a href="#mens">Men</a>
+<a href="#ladies">Ladies</a>
+<a href="#sizes">Size Guide</a>
+<a href="#about">About</a>
+</div>
 </nav>
+
 <section class="hero">
 
-<img src="images/logo.png" alt="Komfy Logo" class="logo">
+<div class="hero-content">
+<h1>Everyday.<br>Effortless.<br>Komfy.</h1>
+
+<p>
+Comfort-first footwear designed for daily wear.
+Lightweight EVR comfort, modern styling and all-day ease.
+</p>
 
 <a class="btn"
 href="https://wa.me/923095835582"
 target="_blank">
-Shop on WhatsApp
+Available on WhatsApp
 </a>
 
-</section>
-
-<section class="section" id="collections">
-
-<h2>Collections</h2>
-
-<div class="cards">
-
-<div class="card">
-<div class="placeholder">Men's Collection</div>
-<h3>Men's Casual Wear</h3>
-<p>Comfortable footwear for everyday use.</p>
 </div>
 
-<div class="card">
-<div class="placeholder">Ladies Collection</div>
-<h3>Ladies Casual Wear</h3>
-<p>Stylish comfort for daily life.</p>
-</div>
-
-<div class="card">
-<div class="placeholder">EVA Sliders</div>
-<h3>EVA Sliders</h3>
-<p>Lightweight & ultra comfortable.</p>
-</div>
-
+<div class="hero-image">
+<img src="images/hero.png" alt="Komfy Hero">
 </div>
 
 </section>
 
-<section class="section" id="new">
+<section class="section" id="mens">
 
-<h2>New Arrivals</h2>
+<h2>Men's Collection</h2>
 
-<div class="cards">
+<div class="products-grid">
 
-<div class="card">
-<div class="placeholder">Coming Soon</div>
-<h3>New Arrival</h3>
-<p>Product details will appear here.</p>
+<div class="product-card">
+<img src="images/mens1.png">
+<h3>Comfort Sliders</h3>
+<p>Everyday comfort for casual wear.</p>
 </div>
 
-<div class="card">
-<div class="placeholder">Coming Soon</div>
-<h3>New Arrival</h3>
-<p>Product details will appear here.</p>
+<div class="product-card">
+<img src="images/mens2.png">
+<h3>Daily Wear</h3>
+<p>Modern design with lightweight comfort.</p>
 </div>
 
-<div class="card">
-<div class="placeholder">Coming Soon</div>
-<h3>New Arrival</h3>
-<p>Product details will appear here.</p>
+<div class="product-card">
+<img src="images/mens3.png">
+<h3>Premium EVR</h3>
+<p>Soft cushioning for all-day use.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="ladies">
+
+<h2>Ladies Collection</h2>
+
+<div class="products-grid">
+
+<div class="product-card">
+<img src="images/ladies1.png">
+<h3>Ladies Comfort</h3>
+<p>Stylish and comfortable everyday wear.</p>
+</div>
+
+<div class="product-card">
+<img src="images/ladies2.png">
+<h3>Soft Step</h3>
+<p>Lightweight and easy to wear.</p>
+</div>
+
+<div class="product-card">
+<img src="images/ladies3.png">
+<h3>Fashion Comfort</h3>
+<p>Made for daily comfort and style.</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="sizes">
+
+<h2>Size Guide</h2>
+
+<div class="size-guide">
+
+<table>
+
+<tr>
+<th>PK Size</th>
+<th>EU Size</th>
+</tr>
+
+<tr>
+<td>6</td>
+<td>40</td>
+</tr>
+
+<tr>
+<td>7</td>
+<td>41</td>
+</tr>
+
+<tr>
+<td>8</td>
+<td>42</td>
+</tr>
+
+<tr>
+<td>9</td>
+<td>43</td>
+</tr>
+
+<tr>
+<td>10</td>
+<td>44</td>
+</tr>
+
+</table>
+
+</div>
+
+</section>
+
+<section class="section">
+
+<h2>Why Komfy?</h2>
+
+<div class="features">
+
+<div class="feature">
+<h3>EVR Comfort</h3>
+<p>Lightweight cushioning designed for everyday use.</p>
+</div>
+
+<div class="feature">
+<h3>Daily Wear</h3>
+<p>Built for comfort whether you're at home or outside.</p>
+</div>
+
+<div class="feature">
+<h3>Modern Style</h3>
+<p>Simple designs that pair with every outfit.</p>
 </div>
 
 </div>
@@ -263,9 +425,9 @@ Shop on WhatsApp
 <div class="about">
 
 <p>
-Komfy brings premium casual footwear designed for everyday comfort.
-From stylish men's shoes and ladies footwear to ultra-light EVR sliders,
-every pair is selected to make your daily routine more comfortable.
+Komfy is built around one idea: comfortable footwear for everyday life.
+Our collection focuses on lightweight EVR slippers and sliders that combine comfort, simplicity and style.
+Whether you're relaxing at home or heading out, Komfy helps every step feel effortless.
 </p>
 
 </div>
@@ -274,10 +436,10 @@ every pair is selected to make your daily routine more comfortable.
 
 <section class="cta">
 
-<h2>Need the Latest Arrivals?</h2>
+<h2>Ready to Order?</h2>
 
-<p style="margin-bottom:25px;">
-Message us directly on WhatsApp.
+<p>
+Message us directly on WhatsApp for availability and orders.
 </p>
 
 <a class="btn"
@@ -289,7 +451,7 @@ Chat on WhatsApp
 </section>
 
 <div class="footer">
-© 2026 KOMFY. All Rights Reserved.
+© 2026 KOMFY | Everyday. Effortless. Komfy.
 </div>
 
 </body>
